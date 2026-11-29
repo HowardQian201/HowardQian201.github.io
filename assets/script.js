@@ -50,7 +50,9 @@
     var tags = Array.isArray(p.tags) && p.tags.length
       ? '<ul class="pub-tags">' + p.tags.map(function (t) { return '<li>' + escapeHtml(t) + '</li>'; }).join('') + '</ul>'
       : '';
-    return '<article class="pub"' + (hasYear ? ' data-year="' + escapeHtml(String(p.year)) + '"' : '') + '>'
+    // First author = the author list starts with the *starred* name.
+    var isFirst = /^\s*\*/.test(String(p.authors || ''));
+    return '<article class="pub"' + (isFirst ? ' data-first' : '') + (hasYear ? ' data-year="' + escapeHtml(String(p.year)) + '"' : '') + '>'
       + thumb
       + '<div class="pub-body">'
       + '<h3 class="pub-title">' + escapeHtml(p.title || '') + '</h3>'
@@ -61,6 +63,17 @@
   }
 
   var pubList = document.getElementById('pub-list');
+  var pubFilter = document.getElementById('pub-filter');
+  if (pubList && pubFilter) {
+    pubFilter.addEventListener('click', function (e) {
+      var btn = e.target.closest('.seg-btn');
+      if (!btn) return;
+      pubList.classList.toggle('first-only', btn.getAttribute('data-filter') === 'first');
+      Array.prototype.forEach.call(pubFilter.querySelectorAll('.seg-btn'), function (b) {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+    });
+  }
   if (pubList) {
     fetch('data/publications.json')
       .then(function (r) { return r.json(); })

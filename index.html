@@ -129,7 +129,13 @@
 
         <!-- Publications -->
         <section id="publications" class="section" aria-label="Publications">
-          <h2 class="section-title">Publications</h2>
+          <div class="section-head">
+            <h2 class="section-title">Publications</h2>
+            <div id="pub-filter" class="seg" role="group" aria-label="Filter publications">
+              <button type="button" class="seg-btn" data-filter="first" aria-pressed="false">1st author</button>
+              <button type="button" class="seg-btn" data-filter="all" aria-pressed="true">All</button>
+            </div>
+          </div>
           <div id="pub-list" class="pub-list">
             <!-- Populated by script.js from data/publications.json -->
           </div>
