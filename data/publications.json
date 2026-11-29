@@ -45,7 +45,7 @@
   {
     "title": "MotionBits: Video Segmentation through Motion-Level Analysis of Rigid Bodies",
     "authors": "*Howard H. Qian*, Kejia Ren, Yu Xiang, Vicente Ordonez, Kaiyu Hang",
-    "venue": "arXiv",
+    "venue": "IEEE Robotics and Automation Letters (RA-L)",
     "year": 2026,
     "image": "assets/MotionBits.png",
     "tags": ["interactive perception", "motion segmentation"],
