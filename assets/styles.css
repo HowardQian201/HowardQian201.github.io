@@ -116,8 +116,8 @@ main { padding: 64px 0 0; min-width: 0; }
 .btn-secondary:hover { background: var(--bg-soft); color: var(--text); }
 
 /* ------------------------------------------------------------- sections */
-.section { padding-bottom: clamp(72px, 9vw, 120px); scroll-margin-top: 88px; }
-.section-title { font-size: 26px; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 28px; position: relative; padding-bottom: 14px; }
+.section { padding-bottom: clamp(36px, 3vw, 44px); scroll-margin-top: 88px; }
+.section-title { font-size: 26px; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 22px; position: relative; padding-bottom: 14px; }
 .section-title::after { content: ""; position: absolute; left: 0; bottom: 0; width: 36px; height: 3px; border-radius: 3px; background: var(--accent); }
 
 .prose { color: var(--text-2); font-size: 16.5px; line-height: 1.75; }
@@ -125,7 +125,7 @@ main { padding: 64px 0 0; min-width: 0; }
 .prose a { color: var(--text); font-weight: 600; text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 4px; text-decoration-thickness: 1.5px; transition: text-decoration-color 0.15s ease, color 0.15s ease; }
 .prose a:hover { color: var(--accent); text-decoration-color: var(--accent); }
 
-.about-cards { display: grid; grid-template-columns: 1.6fr 1fr; gap: 14px; margin-top: 28px; }
+.about-cards { display: grid; grid-template-columns: 1.6fr 1fr; gap: 14px; margin-top: 24px; }
 
 /* ---------------------------------------------------------------- cards */
 .card {
