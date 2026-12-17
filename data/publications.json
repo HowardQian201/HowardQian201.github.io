@@ -16,8 +16,8 @@
   {
     "title": "RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning",
     "authors": "*Howard H. Qian*, Yiting Chen, Yunfei Xie, Kejia Ren, Podshara Chanrungmaneekul, Gaotian Wang, Bowen Wen, Chen Wei, Kaiyu Hang",
-    "venue": "arXiv",
-    "year": 2026,
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "year": 2027,
     "image": "assets/robotok.png",
     "tags": ["learning from human videos", "video retrieval", "dexterous manipulation"],
     "links": {
